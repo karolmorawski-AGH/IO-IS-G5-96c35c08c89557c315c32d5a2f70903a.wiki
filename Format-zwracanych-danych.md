@@ -2,14 +2,17 @@ Struktury/macierze które przyjmują metody rysujące w klasie _DrawGraph_
 
 
 ## Graf zależności pomiędzy plikami:
-
+```python
+# TODO
+```
 ## Graf zależności pomiędzy metodami/funkcjami:
 ```python
 # TODO
 ```
 ## Graf zależności pomiędzy modułami:
 ```python
-# Macierzowa reprezentacja grafu - wagi to ilość wystąpienia danej relacji (pomiędzy modułami)
+# Macierzowa reprezentacja grafu - wagi to ilość wystąpienia danej 
+# relacji (pomiędzy modułami)
         array = [["",        "main.py", "graphgen.py", "pgraphdraw.py"],
                  ["main.py",       "0",      "1",           "1"],
                  ["graphgen.py",   "0",      "0",           "0"],
