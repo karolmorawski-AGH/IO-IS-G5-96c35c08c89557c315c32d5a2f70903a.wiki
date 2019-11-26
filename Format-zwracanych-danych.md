@@ -3,7 +3,8 @@ Struktury/macierze które przyjmują metody rysujące w klasie _DrawGraph_
 
 ## Graf zależności pomiędzy plikami:
 ```python
-# Macierz opisuje połączenia pomiędzy plikami, ["nazwa_modulu(rozmiar_pliku)", waga_krawedzi]
+# Macierz opisuje połączenia pomiędzy plikami
+# ["nazwa_modulu(rozmiar_pliku)", waga_krawedzi]
 # Waga krawędzi - ilość zależności pomiędzy plikami
 x = [['graph_sketcher.py\n(3251)', 'graph_generator.py\n(8566)', 0], 
     ['main.py\n(2905)', 'graph_sketcher.py\n(3251)', 0]]
